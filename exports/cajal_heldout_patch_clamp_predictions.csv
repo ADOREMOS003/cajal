@@ -1,0 +1,25 @@
+variant_id,gene_symbol,aa_summary,truth_class,predicted_class,correct,esm2_llr,pangolin_splice,ap_thresh_mv,firing_gain,dendritic_bap,spine_vol_fold,psd_fold,citation
+SCN8A_p.D58N,SCN8A,p.D58N,benign,benign,True,-0.40055,0.0,-0.0507,0.9875,1.0382,1.0057,1.0046,Blanchard et al. J Med Genet 2015
+SCN8A_ClinVar_Benign_chr12_51721807,SCN8A,p.L633V,benign,benign,True,-0.99826,0.0,-0.082,0.991,1.0657,1.0098,1.0079,ClinVar Benign Missense Control
+SCN8A_p.N984K,SCN8A,p.N984K,gain_of_function,gain_of_function,True,0.97342,0.0031,-1.895,1.1708,1.0953,1.0143,1.0114,Blanchard et al. J Med Genet 2015
+SCN8A_p.R1617Q,SCN8A,p.R1617Q,gain_of_function,gain_of_function,True,-2.31863,0.0,-1.1779,1.0996,1.0731,1.011,1.0088,Wagnon et al. Hum Mol Genet 2016
+SCN8A_p.N1768D,SCN8A,p.N1768D,gain_of_function,loss_of_function,False,-3.2954,0.0,0.3669,1.0125,0.8185,0.9728,0.9782,Veeramah et al. AJHG 2012 / Wagnon et al. 2015
+SCN8A_p.R1872Q,SCN8A,p.R1872Q,gain_of_function,gain_of_function,True,-0.71993,0.0,-1.4961,1.1312,1.083,1.0125,1.01,Wagnon et al. Hum Mutat 2016
+SCN8A_p.R1872W,SCN8A,p.R1872W,gain_of_function,gain_of_function,True,-2.01429,0.0,-1.674,1.1489,1.0884,1.0133,1.0106,Wagnon et al. Hum Mutat 2016
+SCN8A_p.R223G,SCN8A,p.R223G,loss_of_function,loss_of_function,True,-7.28221,0.00015,0.8137,0.9561,0.857,0.9786,0.9828,de Kovel et al. Neurology 2014
+SCN8A_p.G1451S,SCN8A,p.G1451S,loss_of_function,gain_of_function,False,-2.97036,0.0,-2.1498,1.1962,1.1031,1.0155,1.0124,Blanchard et al. J Med Genet 2015
+SCN8A_E10_donor_+1G>A,SCN8A,noncoding_regulatory_or_intronic,loss_of_function,loss_of_function,True,0.0,0.74566,0.0474,1.1009,0.6213,0.9432,0.9546,ClinVar canonical splice-donor LoF
+SCN1A_ClinVar_Benign_chr2_166036278,SCN1A,p.A1067T,benign,benign,True,0.5705,0.0,-0.0798,0.9914,1.0624,1.0094,1.0075,ClinVar Benign Missense Control
+SCN1A_p.Q1489K,SCN1A,p.Q1489K,gain_of_function,gain_of_function,True,-0.57335,0.0,-1.1726,1.1007,1.0667,1.01,1.008,Dichgans et al. Lancet 2005 / Cestele et al. 2008
+SCN1A_p.F1499L,SCN1A,p.F1499L,gain_of_function,benign,False,0.03746,0.0,0.2125,0.9936,0.9313,0.9897,0.9918,Kahlig et al. PNAS 2008 / Cestele et al. 2013
+SCN1A_p.R1648H,SCN1A,p.R1648H,gain_of_function,gain_of_function,True,-4.98893,0.0,-1.1726,1.1007,1.0667,1.01,1.008,Kahlig et al. PNAS 2008 / Tang et al. 2009
+SCN1A_p.L1670W,SCN1A,p.L1670W,gain_of_function,loss_of_function,False,-7.10903,0.0,0.3533,1.0536,0.686,0.9529,0.9623,Dhifallah et al. Front Mol Neurosci 2018
+SCN1A_p.R859C,SCN1A,p.R859C,loss_of_function,loss_of_function,True,-8.62146,0.16689,0.7436,0.9929,0.7603,0.964,0.9712,Barela et al. J Neurosci 2006
+SCN1A_p.R946C,SCN1A,p.R946C,loss_of_function,loss_of_function,True,-3.87478,0.0,0.3428,1.0645,0.6545,0.9482,0.9585,Liao et al. Hum Mol Genet 2010 / Volkers et al. 2011
+SCN1A_E12_donor_+1G>A,SCN1A,noncoding_regulatory_or_intronic,loss_of_function,loss_of_function,True,0.0,0.75671,0.0451,1.1018,0.6198,0.943,0.9544,ClinVar Dravet canonical splice-donor LoF
+SCN9A_ClinVar_Benign_chr2_166242648,SCN9A,p.W1161R,benign,benign,True,2.24125,0.0,-0.0737,0.9922,1.0575,1.0086,1.0069,ClinVar Benign Missense Control
+SCN9A_ClinVar_Benign_chr2_166304310,SCN9A,p.N206D,benign,benign,True,-0.45316,0.00073,-0.0461,0.9884,1.0334,1.005,1.004,ClinVar Benign Missense Control
+SCN9A_p.L858H_iso869,SCN9A,p.L869H,gain_of_function,gain_of_function,True,-7.61962,0.0,-2.2299,1.2355,1.0003,1.0001,1.0,Cummins et al. J Neurosci 2004
+SCN9A_p.I1461T_iso1472,SCN9A,p.I1472T,gain_of_function,benign,False,-0.3624,6e-05,0.1718,0.9922,0.95,0.9925,0.994,Fertleman et al. Neuron 2006
+SCN9A_p.R896Q_iso907,SCN9A,p.R907Q,loss_of_function,loss_of_function,True,0.18611,0.0,0.3763,1.0179,0.7975,0.9696,0.9757,Cox et al. Hum Mutat 2010
+SCN9A_E15_donor_+1G>A,SCN9A,noncoding_regulatory_or_intronic,loss_of_function,loss_of_function,True,0.0,0.52927,0.0805,1.0816,0.659,0.9489,0.9591,Cox et al. Nature 2006 / ClinVar CIP LoF

@@ -1,0 +1,613 @@
+{
+  "elapsed_seconds": 478.47,
+  "heldout_clinvar": {
+    "n_total": 240,
+    "n_pathogenic": 120,
+    "n_benign": 120,
+    "n_missense": 76,
+    "n_splice_or_intronic": 101,
+    "n_nonsense": 29,
+    "pooled_all_metrics": {
+      "Cajal_Frozen_ZeroShot": {
+        "auroc": 0.9734,
+        "auprc": 0.9842,
+        "n_evaluated": 240.0
+      },
+      "ESM2_35M_Only": {
+        "auroc": 0.8121,
+        "auprc": 0.8482,
+        "n_evaluated": 240.0
+      },
+      "Pangolin_Brain_Only": {
+        "auroc": 0.6894,
+        "auprc": 0.7548,
+        "n_evaluated": 240.0
+      },
+      "CADD": {
+        "auroc": 0.9371,
+        "auprc": 0.9666,
+        "n_evaluated": 233.0
+      },
+      "phyloP": {
+        "auroc": 0.9606,
+        "auprc": 0.967,
+        "n_evaluated": 233.0
+      },
+      "phastCons": {
+        "auroc": 0.9181,
+        "auprc": 0.8625,
+        "n_evaluated": 233.0
+      },
+      "GPN-MSA": {
+        "auroc": 0.9821,
+        "auprc": 0.9987,
+        "n_evaluated": 60.0
+      },
+      "NT-v2": {
+        "auroc": 0.9167,
+        "auprc": 0.995,
+        "n_evaluated": 59.0
+      },
+      "Evo2-7B": {
+        "auroc": 0.9226,
+        "auprc": 0.9954,
+        "n_evaluated": 59.0
+      },
+      "ESM-1b": {
+        "auroc": 0.9938,
+        "auprc": 0.9997,
+        "n_evaluated": 57.0
+      }
+    },
+    "missense_only_metrics": {
+      "Cajal_Frozen_ZeroShot": {
+        "auroc": 0.9394,
+        "auprc": 0.9915,
+        "n_evaluated": 76.0
+      },
+      "ESM2_35M_Only": {
+        "auroc": 0.8394,
+        "auprc": 0.9749,
+        "n_evaluated": 76.0
+      },
+      "Pangolin_Brain_Only": {
+        "auroc": 0.572,
+        "auprc": 0.9133,
+        "n_evaluated": 76.0
+      },
+      "CADD": {
+        "auroc": 0.8864,
+        "auprc": 0.9843,
+        "n_evaluated": 76.0
+      },
+      "phyloP": {
+        "auroc": 0.9318,
+        "auprc": 0.9902,
+        "n_evaluated": 76.0
+      },
+      "phastCons": {
+        "auroc": 0.8848,
+        "auprc": 0.9676,
+        "n_evaluated": 76.0
+      },
+      "GPN-MSA": {
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "n_evaluated": 57.0
+      },
+      "NT-v2": {
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "n_evaluated": 57.0
+      },
+      "Evo2-7B": {
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "n_evaluated": 57.0
+      },
+      "ESM-1b": {
+        "auroc": 0.9906,
+        "auprc": 0.9997,
+        "n_evaluated": 55.0
+      }
+    },
+    "splice_intronic_metrics": {
+      "Cajal_Frozen_ZeroShot": {
+        "auroc": 0.9871,
+        "auprc": 0.9737,
+        "n_evaluated": 101.0
+      },
+      "ESM2_35M_Only": {
+        "auroc": 0.5,
+        "auprc": 0.2475,
+        "n_evaluated": 101.0
+      },
+      "Pangolin_Brain_Only": {
+        "auroc": 0.965,
+        "auprc": 0.9566,
+        "n_evaluated": 101.0
+      },
+      "CADD": {
+        "auroc": 0.9994,
+        "auprc": 0.9982,
+        "n_evaluated": 99.0
+      },
+      "phyloP": {
+        "auroc": 0.9926,
+        "auprc": 0.9821,
+        "n_evaluated": 99.0
+      },
+      "phastCons": {
+        "auroc": 0.9754,
+        "auprc": 0.872,
+        "n_evaluated": 99.0
+      }
+    },
+    "per_gene_metrics": {
+      "SCN8A": {
+        "n_variants": 48.0,
+        "n_pathogenic": 24.0,
+        "n_benign": 24.0,
+        "cajal_auroc": 0.9158,
+        "cajal_auprc": 0.9488,
+        "cadd_auroc": 0.875,
+        "esm2_only_auroc": 0.8012,
+        "pangolin_only_auroc": 0.5694
+      },
+      "SCN1A": {
+        "n_variants": 48.0,
+        "n_pathogenic": 24.0,
+        "n_benign": 24.0,
+        "cajal_auroc": 0.9583,
+        "cajal_auprc": 0.9792,
+        "cadd_auroc": 1.0,
+        "esm2_only_auroc": 0.9002,
+        "pangolin_only_auroc": 0.7326
+      },
+      "SCN9A": {
+        "n_variants": 48.0,
+        "n_pathogenic": 24.0,
+        "n_benign": 24.0,
+        "cajal_auroc": 0.9965,
+        "cajal_auprc": 0.9968,
+        "cadd_auroc": 0.9965,
+        "esm2_only_auroc": 0.8481,
+        "pangolin_only_auroc": 0.6137
+      },
+      "NF1": {
+        "n_variants": 48.0,
+        "n_pathogenic": 24.0,
+        "n_benign": 24.0,
+        "cajal_auroc": 0.9913,
+        "cajal_auprc": 0.9928,
+        "cadd_auroc": 0.8333,
+        "esm2_only_auroc": 0.6554,
+        "pangolin_only_auroc": 0.6858
+      },
+      "RASA1": {
+        "n_variants": 48.0,
+        "n_pathogenic": 24.0,
+        "n_benign": 24.0,
+        "cajal_auroc": 1.0,
+        "cajal_auprc": 1.0,
+        "cadd_auroc": 1.0,
+        "esm2_only_auroc": 0.8542,
+        "pangolin_only_auroc": 0.8299
+      }
+    }
+  },
+  "heldout_patch_clamp": {
+    "n_total": 24,
+    "overall_3way_accuracy": 0.7917,
+    "overall_macro_f1": 0.7979,
+    "overall_gof_vs_lof_auroc": 0.7955,
+    "per_gene_accuracy": {
+      "SCN8A": 0.8,
+      "SCN1A": 0.75,
+      "SCN9A": 0.8333
+    },
+    "confusion_matrix": {
+      "gain_of_function": {
+        "gain_of_function": 7,
+        "loss_of_function": 2,
+        "benign": 2
+      },
+      "loss_of_function": {
+        "gain_of_function": 1,
+        "loss_of_function": 7,
+        "benign": 0
+      },
+      "benign": {
+        "gain_of_function": 0,
+        "loss_of_function": 0,
+        "benign": 5
+      }
+    },
+    "predictions": [
+      {
+        "variant_id": "SCN8A_p.D58N",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.D58N",
+        "truth_class": "benign",
+        "predicted_class": "benign",
+        "correct": true,
+        "esm2_llr": -0.40055,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -0.0507,
+        "firing_gain": 0.9875,
+        "dendritic_bap": 1.0382,
+        "spine_vol_fold": 1.0057,
+        "psd_fold": 1.0046,
+        "citation": "Blanchard et al. J Med Genet 2015"
+      },
+      {
+        "variant_id": "SCN8A_ClinVar_Benign_chr12_51721807",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.L633V",
+        "truth_class": "benign",
+        "predicted_class": "benign",
+        "correct": true,
+        "esm2_llr": -0.99826,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -0.082,
+        "firing_gain": 0.991,
+        "dendritic_bap": 1.0657,
+        "spine_vol_fold": 1.0098,
+        "psd_fold": 1.0079,
+        "citation": "ClinVar Benign Missense Control"
+      },
+      {
+        "variant_id": "SCN8A_p.N984K",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.N984K",
+        "truth_class": "gain_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": true,
+        "esm2_llr": 0.97342,
+        "pangolin_splice": 0.0031,
+        "ap_thresh_mv": -1.895,
+        "firing_gain": 1.1708,
+        "dendritic_bap": 1.0953,
+        "spine_vol_fold": 1.0143,
+        "psd_fold": 1.0114,
+        "citation": "Blanchard et al. J Med Genet 2015"
+      },
+      {
+        "variant_id": "SCN8A_p.R1617Q",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.R1617Q",
+        "truth_class": "gain_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": true,
+        "esm2_llr": -2.31863,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -1.1779,
+        "firing_gain": 1.0996,
+        "dendritic_bap": 1.0731,
+        "spine_vol_fold": 1.011,
+        "psd_fold": 1.0088,
+        "citation": "Wagnon et al. Hum Mol Genet 2016"
+      },
+      {
+        "variant_id": "SCN8A_p.N1768D",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.N1768D",
+        "truth_class": "gain_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": false,
+        "esm2_llr": -3.2954,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": 0.3669,
+        "firing_gain": 1.0125,
+        "dendritic_bap": 0.8185,
+        "spine_vol_fold": 0.9728,
+        "psd_fold": 0.9782,
+        "citation": "Veeramah et al. AJHG 2012 / Wagnon et al. 2015"
+      },
+      {
+        "variant_id": "SCN8A_p.R1872Q",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.R1872Q",
+        "truth_class": "gain_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": true,
+        "esm2_llr": -0.71993,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -1.4961,
+        "firing_gain": 1.1312,
+        "dendritic_bap": 1.083,
+        "spine_vol_fold": 1.0125,
+        "psd_fold": 1.01,
+        "citation": "Wagnon et al. Hum Mutat 2016"
+      },
+      {
+        "variant_id": "SCN8A_p.R1872W",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.R1872W",
+        "truth_class": "gain_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": true,
+        "esm2_llr": -2.01429,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -1.674,
+        "firing_gain": 1.1489,
+        "dendritic_bap": 1.0884,
+        "spine_vol_fold": 1.0133,
+        "psd_fold": 1.0106,
+        "citation": "Wagnon et al. Hum Mutat 2016"
+      },
+      {
+        "variant_id": "SCN8A_p.R223G",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.R223G",
+        "truth_class": "loss_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": true,
+        "esm2_llr": -7.28221,
+        "pangolin_splice": 0.00015,
+        "ap_thresh_mv": 0.8137,
+        "firing_gain": 0.9561,
+        "dendritic_bap": 0.857,
+        "spine_vol_fold": 0.9786,
+        "psd_fold": 0.9828,
+        "citation": "de Kovel et al. Neurology 2014"
+      },
+      {
+        "variant_id": "SCN8A_p.G1451S",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "p.G1451S",
+        "truth_class": "loss_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": false,
+        "esm2_llr": -2.97036,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -2.1498,
+        "firing_gain": 1.1962,
+        "dendritic_bap": 1.1031,
+        "spine_vol_fold": 1.0155,
+        "psd_fold": 1.0124,
+        "citation": "Blanchard et al. J Med Genet 2015"
+      },
+      {
+        "variant_id": "SCN8A_E10_donor_+1G>A",
+        "gene_symbol": "SCN8A",
+        "aa_summary": "noncoding_regulatory_or_intronic",
+        "truth_class": "loss_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": true,
+        "esm2_llr": 0.0,
+        "pangolin_splice": 0.74566,
+        "ap_thresh_mv": 0.0474,
+        "firing_gain": 1.1009,
+        "dendritic_bap": 0.6213,
+        "spine_vol_fold": 0.9432,
+        "psd_fold": 0.9546,
+        "citation": "ClinVar canonical splice-donor LoF"
+      },
+      {
+        "variant_id": "SCN1A_ClinVar_Benign_chr2_166036278",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "p.A1067T",
+        "truth_class": "benign",
+        "predicted_class": "benign",
+        "correct": true,
+        "esm2_llr": 0.5705,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -0.0798,
+        "firing_gain": 0.9914,
+        "dendritic_bap": 1.0624,
+        "spine_vol_fold": 1.0094,
+        "psd_fold": 1.0075,
+        "citation": "ClinVar Benign Missense Control"
+      },
+      {
+        "variant_id": "SCN1A_p.Q1489K",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "p.Q1489K",
+        "truth_class": "gain_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": true,
+        "esm2_llr": -0.57335,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -1.1726,
+        "firing_gain": 1.1007,
+        "dendritic_bap": 1.0667,
+        "spine_vol_fold": 1.01,
+        "psd_fold": 1.008,
+        "citation": "Dichgans et al. Lancet 2005 / Cestele et al. 2008"
+      },
+      {
+        "variant_id": "SCN1A_p.F1499L",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "p.F1499L",
+        "truth_class": "gain_of_function",
+        "predicted_class": "benign",
+        "correct": false,
+        "esm2_llr": 0.03746,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": 0.2125,
+        "firing_gain": 0.9936,
+        "dendritic_bap": 0.9313,
+        "spine_vol_fold": 0.9897,
+        "psd_fold": 0.9918,
+        "citation": "Kahlig et al. PNAS 2008 / Cestele et al. 2013"
+      },
+      {
+        "variant_id": "SCN1A_p.R1648H",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "p.R1648H",
+        "truth_class": "gain_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": true,
+        "esm2_llr": -4.98893,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -1.1726,
+        "firing_gain": 1.1007,
+        "dendritic_bap": 1.0667,
+        "spine_vol_fold": 1.01,
+        "psd_fold": 1.008,
+        "citation": "Kahlig et al. PNAS 2008 / Tang et al. 2009"
+      },
+      {
+        "variant_id": "SCN1A_p.L1670W",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "p.L1670W",
+        "truth_class": "gain_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": false,
+        "esm2_llr": -7.10903,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": 0.3533,
+        "firing_gain": 1.0536,
+        "dendritic_bap": 0.686,
+        "spine_vol_fold": 0.9529,
+        "psd_fold": 0.9623,
+        "citation": "Dhifallah et al. Front Mol Neurosci 2018"
+      },
+      {
+        "variant_id": "SCN1A_p.R859C",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "p.R859C",
+        "truth_class": "loss_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": true,
+        "esm2_llr": -8.62146,
+        "pangolin_splice": 0.16689,
+        "ap_thresh_mv": 0.7436,
+        "firing_gain": 0.9929,
+        "dendritic_bap": 0.7603,
+        "spine_vol_fold": 0.964,
+        "psd_fold": 0.9712,
+        "citation": "Barela et al. J Neurosci 2006"
+      },
+      {
+        "variant_id": "SCN1A_p.R946C",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "p.R946C",
+        "truth_class": "loss_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": true,
+        "esm2_llr": -3.87478,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": 0.3428,
+        "firing_gain": 1.0645,
+        "dendritic_bap": 0.6545,
+        "spine_vol_fold": 0.9482,
+        "psd_fold": 0.9585,
+        "citation": "Liao et al. Hum Mol Genet 2010 / Volkers et al. 2011"
+      },
+      {
+        "variant_id": "SCN1A_E12_donor_+1G>A",
+        "gene_symbol": "SCN1A",
+        "aa_summary": "noncoding_regulatory_or_intronic",
+        "truth_class": "loss_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": true,
+        "esm2_llr": 0.0,
+        "pangolin_splice": 0.75671,
+        "ap_thresh_mv": 0.0451,
+        "firing_gain": 1.1018,
+        "dendritic_bap": 0.6198,
+        "spine_vol_fold": 0.943,
+        "psd_fold": 0.9544,
+        "citation": "ClinVar Dravet canonical splice-donor LoF"
+      },
+      {
+        "variant_id": "SCN9A_ClinVar_Benign_chr2_166242648",
+        "gene_symbol": "SCN9A",
+        "aa_summary": "p.W1161R",
+        "truth_class": "benign",
+        "predicted_class": "benign",
+        "correct": true,
+        "esm2_llr": 2.24125,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -0.0737,
+        "firing_gain": 0.9922,
+        "dendritic_bap": 1.0575,
+        "spine_vol_fold": 1.0086,
+        "psd_fold": 1.0069,
+        "citation": "ClinVar Benign Missense Control"
+      },
+      {
+        "variant_id": "SCN9A_ClinVar_Benign_chr2_166304310",
+        "gene_symbol": "SCN9A",
+        "aa_summary": "p.N206D",
+        "truth_class": "benign",
+        "predicted_class": "benign",
+        "correct": true,
+        "esm2_llr": -0.45316,
+        "pangolin_splice": 0.00073,
+        "ap_thresh_mv": -0.0461,
+        "firing_gain": 0.9884,
+        "dendritic_bap": 1.0334,
+        "spine_vol_fold": 1.005,
+        "psd_fold": 1.004,
+        "citation": "ClinVar Benign Missense Control"
+      },
+      {
+        "variant_id": "SCN9A_p.L858H_iso869",
+        "gene_symbol": "SCN9A",
+        "aa_summary": "p.L869H",
+        "truth_class": "gain_of_function",
+        "predicted_class": "gain_of_function",
+        "correct": true,
+        "esm2_llr": -7.61962,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": -2.2299,
+        "firing_gain": 1.2355,
+        "dendritic_bap": 1.0003,
+        "spine_vol_fold": 1.0001,
+        "psd_fold": 1.0,
+        "citation": "Cummins et al. J Neurosci 2004"
+      },
+      {
+        "variant_id": "SCN9A_p.I1461T_iso1472",
+        "gene_symbol": "SCN9A",
+        "aa_summary": "p.I1472T",
+        "truth_class": "gain_of_function",
+        "predicted_class": "benign",
+        "correct": false,
+        "esm2_llr": -0.3624,
+        "pangolin_splice": 6e-05,
+        "ap_thresh_mv": 0.1718,
+        "firing_gain": 0.9922,
+        "dendritic_bap": 0.95,
+        "spine_vol_fold": 0.9925,
+        "psd_fold": 0.994,
+        "citation": "Fertleman et al. Neuron 2006"
+      },
+      {
+        "variant_id": "SCN9A_p.R896Q_iso907",
+        "gene_symbol": "SCN9A",
+        "aa_summary": "p.R907Q",
+        "truth_class": "loss_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": true,
+        "esm2_llr": 0.18611,
+        "pangolin_splice": 0.0,
+        "ap_thresh_mv": 0.3763,
+        "firing_gain": 1.0179,
+        "dendritic_bap": 0.7975,
+        "spine_vol_fold": 0.9696,
+        "psd_fold": 0.9757,
+        "citation": "Cox et al. Hum Mutat 2010"
+      },
+      {
+        "variant_id": "SCN9A_E15_donor_+1G>A",
+        "gene_symbol": "SCN9A",
+        "aa_summary": "noncoding_regulatory_or_intronic",
+        "truth_class": "loss_of_function",
+        "predicted_class": "loss_of_function",
+        "correct": true,
+        "esm2_llr": 0.0,
+        "pangolin_splice": 0.52927,
+        "ap_thresh_mv": 0.0805,
+        "firing_gain": 1.0816,
+        "dendritic_bap": 0.659,
+        "spine_vol_fold": 0.9489,
+        "psd_fold": 0.9591,
+        "citation": "Cox et al. Nature 2006 / ClinVar CIP LoF"
+      }
+    ]
+  }
+}

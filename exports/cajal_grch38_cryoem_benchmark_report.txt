@@ -1,0 +1,50 @@
+=== TASK A: GRCh38 ClinVar SCN2A + SYNGAP1 Benchmark (N=122: 111 Pathogenic, 11 Benign | 110 coding, 12 non-coding/splice) ===
+MODEL (ALL VARIANTS)                            AUROC    AUPRC
+----------------------------------------------------------------
+Cajal_Full_Plant (Pangolin+ESM2+NMD+UOT)       0.9320   0.9935
+ESM2_35M_MaskedMarginal_Only                   0.7658   0.9753
+Pangolin_Brain_ResNet_Only                     0.5311   0.9240
+
+MODEL (CODING SUBSET HEAD-TO-HEAD)              AUROC    AUPRC
+----------------------------------------------------------------
+Cajal_Full_Plant                               0.9444   0.9990
+ESM2_35M_Only                                  0.7685   0.9953
+CADD                                           1.0000   1.0000
+GPN-MSA                                        1.0000   1.0000
+Evo2-7B                                        0.9769   0.9996
+NT-v2                                          0.8981   0.9981
+ESM-1b                                         1.0000   1.0000
+
+=== TASK B: Published Experimental Patch-Clamp (SCN2A) & Functional Variomics (SYNGAP1) ===
+SCN2A 3-way accuracy (GoF vs LoF vs Benign): 100.0% | Macro-F1: 1.000 | GoF-vs-LoF AUROC: 1.0000
+SYNGAP1 functional accuracy: 100.0% | Combined cohort accuracy: 100.0%
+--------------------------------------------------------------------------------------------------------------------
+VARIANT                  AA         TRUTH             PREDICTED         ESM2_LLR   PANG  dV_th   f-I   bAP  SpVol
+--------------------------------------------------------------------------------------------------------------------
+SCN2A_p.R19K             p.R19K     benign            benign                0.63   0.00  -0.05  0.99  1.04  1.01x [OK]
+SCN2A_p.K908R            p.K908R    benign            benign                0.03   0.02  -0.05  0.99  1.04  1.01x [OK]
+SCN2A_p.E1153K           p.E1153K   benign            benign               -1.42   0.00  -0.08  0.99  1.07  1.01x [OK]
+SCN2A_p.G1522A           p.G1522A   benign            benign                0.45   0.01  -0.05  0.99  1.04  1.01x [OK]
+SCN2A_p.A263V            p.A263V    gain_of_function  gain_of_function     -3.34   0.00  -2.13  1.19  1.10  1.02x [OK]
+SCN2A_p.G879R            p.G879R    gain_of_function  gain_of_function      0.27   0.00  -1.42  1.12  1.08  1.01x [OK]
+SCN2A_p.L1342P           p.L1342P   gain_of_function  gain_of_function     -2.92   0.00  -1.92  1.17  1.10  1.01x [OK]
+SCN2A_p.L1563V           p.L1563V   gain_of_function  gain_of_function     -2.16   0.00  -1.18  1.10  1.07  1.01x [OK]
+SCN2A_p.R1626Q           p.R1626Q   gain_of_function  gain_of_function     -2.43   0.00  -1.18  1.10  1.07  1.01x [OK]
+SCN2A_p.M1879T           p.M1879T   gain_of_function  gain_of_function     -1.01   0.00  -1.18  1.10  1.07  1.01x [OK]
+SCN2A_p.E1880K           p.E1880K   gain_of_function  gain_of_function      0.26   0.00  -1.61  1.14  1.09  1.01x [OK]
+SCN2A_p.R1882Q           p.R1882Q   gain_of_function  gain_of_function     -0.42   0.00  -1.50  1.13  1.08  1.01x [OK]
+SCN2A_p.K156N            p.K156N    loss_of_function  loss_of_function     -1.08   0.01  +0.84  0.92  0.96  0.99x [OK]
+SCN2A_p.R853Q            p.R853Q    loss_of_function  loss_of_function     -7.20   0.00  +0.79  0.98  0.79  0.97x [OK]
+SCN2A_p.G882E            p.G882E    loss_of_function  loss_of_function     -3.97   0.00  +0.33  1.05  0.71  0.96x [OK]
+SCN2A_p.R937C            p.R937C    loss_of_function  loss_of_function     -3.90   0.00  +0.34  1.06  0.65  0.95x [OK]
+SCN2A_p.F978L            p.F978L    loss_of_function  loss_of_function     -0.97   0.00  +0.29  1.00  0.89  0.98x [OK]
+SCN2A_E12_donor_+1G>A    noncoding  loss_of_function  loss_of_function      0.00   0.70  +0.05  1.10  0.63  0.94x [OK]
+SYNGAP1_p.S535T          p.S535T    benign            benign               -0.56   0.00  +0.08  0.98  0.99  0.97x [OK]
+SYNGAP1_p.C233Y          p.C233Y    loss_of_function  loss_of_function     -4.20   0.00  -0.67  1.13  1.04  1.25x [OK]
+SYNGAP1_p.L327P          p.L327P    loss_of_function  loss_of_function     -6.14   0.00  -0.70  1.14  1.04  1.26x [OK]
+SYNGAP1_p.W362R          p.W362R    loss_of_function  loss_of_function     -3.14   0.65  -0.89  1.18  1.05  1.34x [OK]
+SYNGAP1_p.P562L          p.P562L    loss_of_function  loss_of_function      0.84   0.00  -0.50  1.10  1.03  1.19x [OK]
+SYNGAP1_p.R573L          p.R573L    loss_of_function  loss_of_function      2.43   0.00  -0.50  1.10  1.03  1.19x [OK]
+SYNGAP1_p.R579Ter        p.R579*    loss_of_function  loss_of_function    -10.34   0.00  -0.90  1.18  1.05  1.34x [OK]
+SYNGAP1_E8_donor_+1G>A   noncoding  loss_of_function  loss_of_function      0.00   0.79  -0.90  1.18  1.05  1.34x [OK]
+1.34x [OK]

@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0 / Public Domain EMPIAR & EMDB derived summary table",
+  "description": "Empirical neuronal compartment subtomogram census grounding Cajal's Unbalanced Optimal Transport (UOT) ribosomal source weights, 26S proteasomal sink multipliers, and excitatory spine PSD / AMPAR baseline geometry.",
+  "compartments": [
+    {
+      "compartment": "soma",
+      "ribosome_density_per_um3": 1850.0,
+      "polysome_engaged_fraction": 0.68,
+      "proteasome_26s_density_per_um3": 195.0,
+      "substrate_engaged_proteasome_fraction": 0.22,
+      "psd_nanocluster_area_um2": null,
+      "psd_nanoblock_count": null,
+      "ampar_per_psd_mean": null,
+      "synaptic_vesicle_pool_count": null,
+      "uot_ribosome_source_weight": 1.0,
+      "uot_proteasome_sink_multiplier": 1.2991,
+      "empiar_accessions": [
+        "EMPIAR-10804"
+      ],
+      "emdb_accessions": [
+        "EMD-2830",
+        "EMD-13197"
+      ],
+      "primary_citations": [
+        "Hoffmann et al., eLife 10:e70269 (2021) [EMPIAR-10804 / EMD-13197]",
+        "Asano et al., Science 347:439-442 (2015) [EMD-2830]"
+      ]
+    },
+    {
+      "compartment": "axon_initial_segment",
+      "ribosome_density_per_um3": 48.0,
+      "polysome_engaged_fraction": 0.35,
+      "proteasome_26s_density_per_um3": 135.0,
+      "substrate_engaged_proteasome_fraction": 0.2,
+      "psd_nanocluster_area_um2": null,
+      "psd_nanoblock_count": null,
+      "ampar_per_psd_mean": null,
+      "synaptic_vesicle_pool_count": null,
+      "uot_ribosome_source_weight": 0.1632,
+      "uot_proteasome_sink_multiplier": 0.8176,
+      "empiar_accessions": [
+        "EMPIAR-10804"
+      ],
+      "emdb_accessions": [
+        "EMD-2830",
+        "EMD-13197"
+      ],
+      "primary_citations": [
+        "Hoffmann et al., eLife 10:e70269 (2021) [EMPIAR-10804]",
+        "Asano et al., Science 347:439-442 (2015) [EMD-2830]"
+      ]
+    },
+    {
+      "compartment": "proximal_dendrite",
+      "ribosome_density_per_um3": 589.0,
+      "polysome_engaged_fraction": 0.56,
+      "proteasome_26s_density_per_um3": 155.0,
+      "substrate_engaged_proteasome_fraction": 0.21,
+      "psd_nanocluster_area_um2": null,
+      "psd_nanoblock_count": null,
+      "ampar_per_psd_mean": null,
+      "synaptic_vesicle_pool_count": null,
+      "uot_ribosome_source_weight": 0.5699,
+      "uot_proteasome_sink_multiplier": 0.9857,
+      "empiar_accessions": [
+        "EMPIAR-10804"
+      ],
+      "emdb_accessions": [
+        "EMD-13197",
+        "EMD-2830"
+      ],
+      "primary_citations": [
+        "Hoffmann et al., eLife 10:e70269 (2021) [EMPIAR-10804: 589 +/- 344 ribo/um^3]",
+        "Asano et al., Science 347:439-442 (2015) [EMD-2830]"
+      ]
+    },
+    {
+      "compartment": "distal_dendrite",
+      "ribosome_density_per_um3": 340.0,
+      "polysome_engaged_fraction": 0.46,
+      "proteasome_26s_density_per_um3": 138.0,
+      "substrate_engaged_proteasome_fraction": 0.2,
+      "psd_nanocluster_area_um2": null,
+      "psd_nanoblock_count": null,
+      "ampar_per_psd_mean": null,
+      "synaptic_vesicle_pool_count": null,
+      "uot_ribosome_source_weight": 0.4166,
+      "uot_proteasome_sink_multiplier": 0.8358,
+      "empiar_accessions": [
+        "EMPIAR-10804",
+        "EMPIAR-11984"
+      ],
+      "emdb_accessions": [
+        "EMD-13197",
+        "EMD-2830"
+      ],
+      "primary_citations": [
+        "Hoffmann et al., eLife 10:e70269 (2021) [EMPIAR-10804]",
+        "Matsui et al., eLife 13:RP98458 (2024) [EMPIAR-11984: CA1 apical dendrites]"
+      ]
+    },
+    {
+      "compartment": "spine",
+      "ribosome_density_per_um3": 235.0,
+      "polysome_engaged_fraction": 0.34,
+      "proteasome_26s_density_per_um3": 168.0,
+      "substrate_engaged_proteasome_fraction": 0.26,
+      "psd_nanocluster_area_um2": 0.076,
+      "psd_nanoblock_count": 3.4,
+      "ampar_per_psd_mean": 54.0,
+      "synaptic_vesicle_pool_count": null,
+      "uot_ribosome_source_weight": 0.3142,
+      "uot_proteasome_sink_multiplier": 1.3228,
+      "empiar_accessions": [
+        "EMPIAR-12109",
+        "EMPIAR-11984"
+      ],
+      "emdb_accessions": [
+        "EMD-45161",
+        "EMD-2830"
+      ],
+      "primary_citations": [
+        "Cole et al., PNAS 121:e2403136121 (2024) [EMPIAR-12109 / EMD-45161: FIB-milled synapses]",
+        "Matsui et al., eLife 13:RP98458 (2024) [EMPIAR-11984: native CA1 AMPAR/PSD cryo-ET]",
+        "Biever et al., Science 367:eaay4991 (2020) [synaptic monosome predominance]"
+      ]
+    },
+    {
+      "compartment": "bouton",
+      "ribosome_density_per_um3": 18.0,
+      "polysome_engaged_fraction": 0.52,
+      "proteasome_26s_density_per_um3": 122.0,
+      "substrate_engaged_proteasome_fraction": 0.2,
+      "psd_nanocluster_area_um2": null,
+      "psd_nanoblock_count": null,
+      "ampar_per_psd_mean": null,
+      "synaptic_vesicle_pool_count": 195.0,
+      "uot_ribosome_source_weight": 0.1277,
+      "uot_proteasome_sink_multiplier": 0.7389,
+      "empiar_accessions": [
+        "EMPIAR-12109",
+        "EMPIAR-10804"
+      ],
+      "emdb_accessions": [
+        "EMD-45161",
+        "EMD-14179"
+      ],
+      "primary_citations": [
+        "Cole et al., PNAS 121:e2403136121 (2024) [EMPIAR-12109 / EMD-45161: presynaptic vesicles & AZ]",
+        "Nedozralova et al., J Cell Biol 221:e202106086 (2022) [EMD-14179: axonal branch/bouton polysomes]",
+        "Hoffmann et al., eLife 10:e70269 (2021) [EMPIAR-10804: 2.0 ribo/um^3 in axon shaft]"
+      ]
+    }
+  ]
+}

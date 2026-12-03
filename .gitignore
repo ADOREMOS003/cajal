@@ -1,0 +1,32 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+src/*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Test, lint & notebook caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# External downloaded model weights & raw RCSB PDB caches
+# (populated via `bash scripts/download_external_weights.sh`)
+vendor/
+.pdb_cache/
+
+# OS / editor files
+.DS_Store
+*.swp
+*~

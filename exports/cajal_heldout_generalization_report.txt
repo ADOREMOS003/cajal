@@ -1,0 +1,75 @@
+=== ZERO-SHOT HELD-OUT CLINVAR BENCHMARK (5 Genes: SCN8A, SCN1A, SCN9A, NF1, RASA1 | N=240: 120 Path, 120 Ben | 76 missense, 101 splice/intronic, 29 nonsense) ===
+POOLED MODEL (ALL HELD-OUT VARIANTS)        AUROC    AUPRC      N
+------------------------------------------------------------------
+Cajal_Frozen_ZeroShot                      0.9734   0.9842    240
+ESM2_35M_Only                              0.8121   0.8482    240
+Pangolin_Brain_Only                        0.6894   0.7548    240
+CADD                                       0.9371   0.9666    233
+phyloP                                     0.9606   0.9670    233
+phastCons                                  0.9181   0.8625    233
+GPN-MSA                                    0.9821   0.9987     60
+NT-v2                                      0.9167   0.9950     59
+Evo2-7B                                    0.9226   0.9954     59
+ESM-1b                                     0.9938   0.9997     57
+
+STRICT MISSENSE-ONLY SUBSET                 AUROC    AUPRC      N
+------------------------------------------------------------------
+Cajal_Frozen_ZeroShot                      0.9394   0.9915     76
+ESM2_35M_Only                              0.8394   0.9749     76
+Pangolin_Brain_Only                        0.5720   0.9133     76
+CADD                                       0.8864   0.9843     76
+phyloP                                     0.9318   0.9902     76
+phastCons                                  0.8848   0.9676     76
+GPN-MSA                                    1.0000   1.0000     57
+NT-v2                                      1.0000   1.0000     57
+Evo2-7B                                    1.0000   1.0000     57
+ESM-1b                                     0.9906   0.9997     55
+
+SPLICE / INTRONIC SUBSET                    AUROC    AUPRC      N
+------------------------------------------------------------------
+Cajal_Frozen_ZeroShot                      0.9871   0.9737    101
+ESM2_35M_Only                              0.5000   0.2475    101
+Pangolin_Brain_Only                        0.9650   0.9566    101
+CADD                                       0.9994   0.9982     99
+phyloP                                     0.9926   0.9821     99
+phastCons                                  0.9754   0.8720     99
+
+PER-GENE HELD-OUT BREAKDOWN     N  CAJAL_AUC  CAJAL_AP  CADD_AUC  ESM2_AUC  PANG_AUC
+----------------------------------------------------------------------
+SCN8A           48     0.9158    0.9488    0.8750    0.8012    0.5694
+SCN1A           48     0.9583    0.9792    1.0000    0.9002    0.7326
+SCN9A           48     0.9965    0.9968    0.9965    0.8481    0.6137
+NF1             48     0.9913    0.9928    0.8333    0.6554    0.6858
+RASA1           48     1.0000    1.0000    1.0000    0.8542    0.8299
+
+=== ZERO-SHOT HELD-OUT PATCH-CLAMP DIRECTIONALITY (SCN8A, SCN1A, SCN9A) ===
+Overall 3-way accuracy (GoF vs LoF vs Benign): 79.2% | Macro-F1: 0.798 | GoF-vs-LoF AUROC: 0.7955
+Per-paralog accuracy: {'SCN8A': 0.8, 'SCN1A': 0.75, 'SCN9A': 0.8333}
+Confusion matrix (truth -> pred): {'gain_of_function': {'gain_of_function': 7, 'loss_of_function': 2, 'benign': 2}, 'loss_of_function': {'gain_of_function': 1, 'loss_of_function': 7, 'benign': 0}, 'benign': {'gain_of_function': 0, 'loss_of_function': 0, 'benign': 5}}
+----------------------------------------------------------------------------------------------------------------------
+VARIANT                              AA         TRUTH             PREDICTED         ESM2_LLR   PANG  dV_th   f-I   bAP
+----------------------------------------------------------------------------------------------------------------------
+SCN8A_p.D58N                         p.D58N     benign            benign               -0.40   0.00  -0.05  0.99  1.04 [OK]
+SCN8A_ClinVar_Benign_chr12_51721807  p.L633V    benign            benign               -1.00   0.00  -0.08  0.99  1.07 [OK]
+SCN8A_p.N984K                        p.N984K    gain_of_function  gain_of_function      0.97   0.00  -1.90  1.17  1.10 [OK]
+SCN8A_p.R1617Q                       p.R1617Q   gain_of_function  gain_of_function     -2.32   0.00  -1.18  1.10  1.07 [OK]
+SCN8A_p.N1768D                       p.N1768D   gain_of_function  loss_of_function     -3.30   0.00  +0.37  1.01  0.82 [XX]
+SCN8A_p.R1872Q                       p.R1872Q   gain_of_function  gain_of_function     -0.72   0.00  -1.50  1.13  1.08 [OK]
+SCN8A_p.R1872W                       p.R1872W   gain_of_function  gain_of_function     -2.01   0.00  -1.67  1.15  1.09 [OK]
+SCN8A_p.R223G                        p.R223G    loss_of_function  loss_of_function     -7.28   0.00  +0.81  0.96  0.86 [OK]
+SCN8A_p.G1451S                       p.G1451S   loss_of_function  gain_of_function     -2.97   0.00  -2.15  1.20  1.10 [XX]
+SCN8A_E10_donor_+1G>A                noncoding  loss_of_function  loss_of_function      0.00   0.75  +0.05  1.10  0.62 [OK]
+SCN1A_ClinVar_Benign_chr2_166036278  p.A1067T   benign            benign                0.57   0.00  -0.08  0.99  1.06 [OK]
+SCN1A_p.Q1489K                       p.Q1489K   gain_of_function  gain_of_function     -0.57   0.00  -1.17  1.10  1.07 [OK]
+SCN1A_p.F1499L                       p.F1499L   gain_of_function  benign                0.04   0.00  +0.21  0.99  0.93 [XX]
+SCN1A_p.R1648H                       p.R1648H   gain_of_function  gain_of_function     -4.99   0.00  -1.17  1.10  1.07 [OK]
+SCN1A_p.L1670W                       p.L1670W   gain_of_function  loss_of_function     -7.11   0.00  +0.35  1.05  0.69 [XX]
+SCN1A_p.R859C                        p.R859C    loss_of_function  loss_of_function     -8.62   0.17  +0.74  0.99  0.76 [OK]
+SCN1A_p.R946C                        p.R946C    loss_of_function  loss_of_function     -3.87   0.00  +0.34  1.06  0.65 [OK]
+SCN1A_E12_donor_+1G>A                noncoding  loss_of_function  loss_of_function      0.00   0.76  +0.05  1.10  0.62 [OK]
+SCN9A_ClinVar_Benign_chr2_166242648  p.W1161R   benign            benign                2.24   0.00  -0.07  0.99  1.06 [OK]
+SCN9A_ClinVar_Benign_chr2_166304310  p.N206D    benign            benign               -0.45   0.00  -0.05  0.99  1.03 [OK]
+SCN9A_p.L858H_iso869                 p.L869H    gain_of_function  gain_of_function     -7.62   0.00  -2.23  1.24  1.00 [OK]
+SCN9A_p.I1461T_iso1472               p.I1472T   gain_of_function  benign               -0.36   0.00  +0.17  0.99  0.95 [XX]
+SCN9A_p.R896Q_iso907                 p.R907Q    loss_of_function  loss_of_function      0.19   0.00  +0.38  1.02  0.80 [OK]
+SCN9A_E15_donor_+1G>A                noncoding  loss_of_function  loss_of_function      0.00   0.53  +0.08  1.08  0.66 [OK]
