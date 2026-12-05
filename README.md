@@ -5,21 +5,13 @@ Simulating how DNA mutations change how neurons fire and brain circuits behave.
 Most genetic tools only guess whether a mutation is "harmless" or "harmful." cajal is an open-source simulator for human and mouse genetics that takes a raw DNA mutation and models what it actually does inside living brain cells:
  * Where proteins go: Tracks how a mutation affects protein production and cleanup across 6 parts of a neuron (cell body, axon, dendrites, and synapses), based on real 3D cell scans.
  * Overactive vs. broken channels: Uses 3D protein structures to determine whether a mutation makes an ion channel fire too much (gain-of-function) or too little (loss-of-function), and how drugs interact with it.
- * Electrical firing & brain circuits: Simulates voltage spikes in single neurons and small networks of excitatory and inhibitory cells—explaining real clinical puzzles like why SCN1A mutations cause Dravet syndrome seizures and why standard sodium-channel drugs can make them worse.
-
-
-## Architecture Overview
-
-```mermaid
-flowchart LR
-    V["Genomic Variant (GRCh38)\nSNV / Indel / Splice"] --> SE["SequenceExtractor\nPromoter • U2/U12 Splice • UTRs • 55-nt NMD"]
-    SE --> H["7-Slot Compiler + Isoform GFlowNet\nPangolin Brain ResNet • Meta ESM-2\nTwo-State Cryo-EM (7FBS vs 6J8E/7W9K)"]
-    H --> DT["Δθ Parameter Bundle\n+ Clean-Room ToS Guard"]
-    DT --> CP["6-Compartment Cryo-ET Plant\nEMPIAR Ribosome / 26S Proteasome / PSD ODEs\n+ Ca²⁺ / Kv Homeostasis"]
-    CP --> EI["Biophysical Traces & E–I Circuit\nL5 Pyramidal HH + PV⁺ Basket WB\nV(t) • f–I • bAP • Na⁺ Blocker (8THG)"]
-```
-
+ * Electrical firing & brain circuits: Simulates voltage spikes in single neurons and small networks of excitatory and inhibitory cells—explaining real clinical puzzles like why SCN1A mutations cause Dravet syndrome seizures and why standard sodium-channel drugs can make them 
 ---
+flowchart LR
+    A["1. DNA Mutation\n"] --> B["2. Gene Reader\n(Checks how RNA is cut & read)"]
+    B --> C["3. Protein Predictor\n(Finds if channel works too much or too little)"]
+    C --> D["4. Cell Simulator\n(Tracks proteins across 6 parts of a neuron)"]
+    D --> E["5. Brain Circuit Output\n(Simulates neuron spikes, seizures & drug effects)"]
 
 ## Headline Validation Results (`v0.3.0`)
 
