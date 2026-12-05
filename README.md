@@ -1,13 +1,12 @@
-# The Cajal Project (`cajal` v0.3.0)
+# The Cajal Project (`cajal`)
 
-**Bridging Genomic Variants to Subcellular Neuronal Turnover, Single-Cell Electrophysiology, and Cortical E–I Circuit Pathology.**
+cajal v0.3.0
+Simulating how DNA mutations change how neurons fire and brain circuits behave.
+Most genetic tools only guess whether a mutation is "harmless" or "harmful." cajal is an open-source simulator for human and mouse genetics that takes a raw DNA mutation and models what it actually does inside living brain cells:
+ * Where proteins go: Tracks how a mutation affects protein production and cleanup across 6 parts of a neuron (cell body, axon, dendrites, and synapses), based on real 3D cell scans.
+ * Overactive vs. broken channels: Uses 3D protein structures to determine whether a mutation makes an ion channel fire too much (gain-of-function) or too little (loss-of-function), and how drugs interact with it.
+ * Electrical firing & brain circuits: Simulates voltage spikes in single neurons and small networks of excitatory and inhibitory cells—explaining real clinical puzzles like why SCN1A mutations cause Dravet syndrome seizures and why standard sodium-channel drugs can make them worse.
 
-`cajal` is an open-source mammalian (Human GRCh38 + Mouse) **Sequence-to-Parameter Compiler**, **Cryo-EM / Cryo-ET Grounded Neuronal Compartment Plant**, and **Coupled Excitatory–Inhibitory (E–I) Microcircuit Simulator**. Rather than stopping at an unsigned binary pathogenicity score, Cajal translates raw genomic coordinates (`VCF` / `SNV` / `indel` / splice) into mechanistic physiological readouts:
-- **Subcellular proteostasis** across 6 neuronal compartments (`soma`, `axon_initial_segment`, `proximal_dendrite`, `distal_dendrite`, `spine`, `bouton`) grounded in **EMPIAR / EMDB in-situ neuronal cryo-electron tomography** ribosome, 26S proteasome, and PSD nanoblock densities.
-- **Two-state single-particle cryo-EM structural biophysics** (`Open PDB: 7FBS` vs. `Fast-Inactivated 6J8E / 7DTD / 8FHD / 7W9K / 6J8G` + `8THG` Riluzole blocker site) separating channel **Gain-of-Function (`GoF`)** from **Loss-of-Function (`LoF`)** without manual 1D domain intervals.
-- **Continuous Hodgkin–Huxley & Wang–Buzsáki voltage traces $V(t)$**, $f\text{–}I$ curves, spatial apical dendritic back-propagating action potential (`bAP`) profiles ($0\text{–}400\ \mu\text{m}$), and **coupled $\text{PV}^+$ fast-spiking interneuron + L5 pyramidal microcircuit dynamics**—resolving the clinical ***SCN1A* Dravet syndrome disinhibition & $\text{Na}^+$ channel blocker paradox**.
-
----
 
 ## Architecture Overview
 
