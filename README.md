@@ -6,12 +6,6 @@ Most genetic tools only guess whether a mutation is "harmless" or "harmful." caj
  * Where proteins go: Tracks how a mutation affects protein production and cleanup across 6 parts of a neuron (cell body, axon, dendrites, and synapses), based on real 3D cell scans.
  * Overactive vs. broken channels: Uses 3D protein structures to determine whether a mutation makes an ion channel fire too much (gain-of-function) or too little (loss-of-function), and how drugs interact with it.
  * Electrical firing & brain circuits: Simulates voltage spikes in single neurons and small networks of excitatory and inhibitory cells—explaining real clinical puzzles like why SCN1A mutations cause Dravet syndrome seizures and why standard sodium-channel drugs can make them 
----
-flowchart LR
-    A["1. DNA Mutation\n"] --> B["2. Gene Reader\n(Checks how RNA is cut & read)"]
-    B --> C["3. Protein Predictor\n(Finds if channel works too much or too little)"]
-    C --> D["4. Cell Simulator\n(Tracks proteins across 6 parts of a neuron)"]
-    D --> E["5. Brain Circuit Output\n(Simulates neuron spikes, seizures & drug effects)"]
 
 ## Headline Validation Results (`v0.3.0`)
 
